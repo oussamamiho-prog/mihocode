@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Group Student</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+  <h1>Student Table</h1>
+
+      <table id="attendanceTable" aria-label="Attendance table">
+  <caption>Tutorial 2 — Attendance (JS implementation)</caption>
+  <thead>
+    <tr>
+      <th rowspan="2">Last Name</th>
+      <th rowspan="2">First Name</th>
+     
+      <th colspan="2">S1</th>
+      <th colspan="2">S2</th>
+      <th colspan="2">S3</th>
+      <th colspan="2">S4</th>
+      <th colspan="2">S5</th>
+      <th colspan="2">S6</th>
+      <th rowspan="2">Absences</th>
+      <th rowspan="2">Participations</th>
+      <th rowspan="2">Message</th>
+    </tr>
+    <tr>
+     
+      <th>P</th><th>Pa</th>
+      <th>P</th><th>Pa</th>
+      <th>P</th><th>Pa</th>
+      <th>P</th><th>Pa</th>
+      <th>P</th><th>Pa</th>
+      <th>P</th><th>Pa</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    
+    <tr data-student-index="0">
+      <td class="student-name">Ahmed</td>
+      <td class="student-name">Sara</td>
+      
+      <td><input class="present" type="checkbox" checked /></td><td><input class="part" type="checkbox" /></td>
+      <td><input class="present" type="checkbox" checked /></td><td><input class="part" type="checkbox" checked /></td>
+      <td><input class="present" type="checkbox" /></td><td><input class="part" type="checkbox" /></td>
+      <td><input class="present" type="checkbox" checked /></td><td><input class="part" type="checkbox" /></td>
+      <td><input class="present" type="checkbox" /></td><td><input class="part" type="checkbox" /></td>
+      <td><input class="present" type="checkbox" /></td><td><input class="part" type="checkbox" /></td>
+      <td class="absences small">0</td>
+      <td class="parts small">0</td>
+      <td class="message small"></td>
+    </tr>
+    <tr data-student-index="1">
+      <td class="student-name">Yacine</td>
+      <td class="student-name">Ali</td>
+      <td><input class="present" type="checkbox" checked /></td><td><input class="part" type="checkbox" checked /></td>
+      <td><input class="present" type="checkbox" checked /></td><td><input class="part" type="checkbox" /></td>
+      <td><input class="present" type="checkbox" checked /></td><td><input class="part" type="checkbox" checked /></td>
+      <td><input class="present" type="checkbox" checked /></td><td><input class="part" type="checkbox" /></td>
+      <td><input class="present" type="checkbox" checked /></td><td><input class="part" type="checkbox" checked /></td>
+      <td><input class="present" type="checkbox" checked /></td><td><input class="part" type="checkbox" /></td>
+      <td class="absences small">0</td>
+      <td class="parts small">0</td>
+      <td class="message small"></td>
+    </tr>
+    <tr data-student-index="2">
+      <td class="student-name">Houcine</td>
+      <td class="student-name">Rania</td>
+      <td><input class="present" type="checkbox" /></td><td><input class="part" type="checkbox" /></td>
+      <td><input class="present" type="checkbox" /></td><td><input class="part" type="checkbox" /></td>
+      <td><input class="present" type="checkbox" checked /></td><td><input class="part" type="checkbox" /></td>
+      <td><input class="present" type="checkbox" /></td><td><input class="part" type="checkbox" /></td>
+      <td><input class="present" type="checkbox" /></td><td><input class="part" type="checkbox" /></td>
+      <td><input class="present" type="checkbox" /></td><td><input class="part" type="checkbox" /></td>
+      <td class="absences small">0</td>
+      <td class="parts small">0</td>
+      <td class="message small"></td>
+    </tr>
+  </tbody>
+</table>
+
+  <script src="index.js"></script>
+</body>
+</html>

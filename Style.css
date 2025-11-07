@@ -1,0 +1,32 @@
+body{
+
+    background-color: aqua;
+ font-family: Arial, Helvetica, sans-serif;
+ text-align: center;
+}
+h1{
+	text-align: center;
+    position: static;
+   background-color: antiquewhite;
+   background-size: cover;
+    background-position: 10;
+}
+
+
+table{
+    background-color:  black;
+    color: aliceblue;
+    width: 800;
+    height: 400;
+   margin: auto;
+}
+th, td {
+padding: 10px;
+border: 1px solid;
+
+}
+input[type="checkbox"]{
+    width: 20px;
+    height: 20px;
+}
+
